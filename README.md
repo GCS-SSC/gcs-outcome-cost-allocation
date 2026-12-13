@@ -109,7 +109,8 @@ fresh extension/host database rebuilds; no live environment is reset by these ch
 
 ## Host coding allocator
 
-Requires SDK `^0.3.17` and the `coding-allocator` capability. The extension supplies
+The [extension manifest](extension.config.ts) declares the compatible SDK range
+and `coding-allocator` capability. The extension supplies
 `server/allocator.ts`; the host owns authorization, financial locks, validation and
 persistence. The standard host Commitment modal declares the total and native currency.
 The extension no longer replaces that modal or inserts Commitment/Payment lines through
